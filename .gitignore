@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# VS Code
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Streamlit cache
+.streamlit/secrets.toml
+
+# Folder yang tidak ingin diupload
+.history/
+.sixth/
+DATA COLLECTION/
+DATA SPLITTING & AUGMENTASI/
+EKSTRAKSI FITUR/
+EVALUASI FINAL/
+MODELING & TUNING/
+PRE-PROCESSING/
+SELEKSI FITUR/
+PREDIKSI/
+
+# OS files
+.DS_Store
+Thumbs.db
