@@ -1,0 +1,38 @@
+# ============================================================
+# requirements.txt
+# Movie Spoiler Classification — Letterboxd Reviews Bahasa Indonesia
+# ============================================================
+#
+# INSTALL SEMUA:
+#   pip install -r requirements.txt
+#
+# KOMPONEN:
+#   app_spoiler.py          → Streamlit web app
+#   letterboxd_scraper_*.py → Selenium scraper
+#   scraper v4              → Selenium + requests scraper
+# ============================================================
+
+# ── Web App ──────────────────────────────────────────────────
+streamlit>=1.35.0
+
+# ── Machine Learning & Feature Engineering ───────────────────
+scikit-learn>=1.3.0
+numpy>=1.24.0
+scipy>=1.11.0
+joblib>=1.3.0
+
+# ── Data Processing ──────────────────────────────────────────
+pandas>=2.0.0
+
+# ── NLP: Indonesian Stopword & Stemmer ───────────────────────
+PySastrawi>=1.2.1
+
+# ── NLP: Language Detection ──────────────────────────────────
+langdetect>=1.0.9
+
+# ── Web Scraping ─────────────────────────────────────────────
+selenium>=4.18.0
+requests>=2.31.0
+
+# ── Standard Library (tidak perlu diinstall, sudah built-in) ─
+# re, os, time, warnings, html, html.parser → bawaan Python 3.x
